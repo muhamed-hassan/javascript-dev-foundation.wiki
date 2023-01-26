@@ -17,7 +17,12 @@ Happy learning 😉
     - [Variables](https://en.wikibooks.org/wiki/JavaScript/Variables)
 
 * Lesson 3
+  - [Operators](https://en.wikibooks.org/wiki/JavaScript/Operators)
 
+* Lesson 4
+  - Flow of Control
+    - [Control Structures](https://en.wikibooks.org/wiki/JavaScript/Control_structures)
+    - [Loops](https://en.wikibooks.org/wiki/JavaScript/Loops)
 
 - ...
   - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into JavaScript code)
