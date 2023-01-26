@@ -25,17 +25,20 @@ Happy learning 😉
     - [Loops](https://en.wikibooks.org/wiki/JavaScript/Loops)
 
 * Lesson 5
+  - [Scope](https://www.w3schools.com/js/js_scope.asp)
+
+* Lesson 6
   - Arrays
     - [Introduction](https://www.w3schools.com/js/js_arrays.asp)
     - [Built-in Functions](https://www.w3schools.com/js/js_array_methods.asp)
     - [Sorting](https://www.w3schools.com/js/js_array_sort.asp)
 
-* Lesson 6
+* Lesson 7
   - [Functions](https://en.wikibooks.org/wiki/JavaScript/Functions)
     - [Lessons Series](https://www.w3schools.com/js/js_function_definition.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214781807-be4ec293-cc08-4636-86fe-05119cbfdb1b.png)
 
-* Lesson 7
+* Lesson 8
   - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into JavaScript code)
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
@@ -49,22 +52,22 @@ Happy learning 😉
       - [Lessons Series](https://www.w3schools.com/js/js_class_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214782005-10008f52-1a93-4e70-aaf1-7c55ec2a6a73.png)
 
-* Lesson 8
+* Lesson 9
   - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
     - [Lessons Series](https://www.w3schools.com/js/js_json_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214784300-61870f37-1eaf-4763-b783-f8a91b12117a.png)
 
-* Lesson 9
+* Lesson 10
   - AJAX
     - [Lessons Series](https://www.w3schools.com/js/js_ajax_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785130-f67099a2-e0a0-41d3-8061-0d82867617cd.png)
 
-* Lesson 10
+* Lesson 11
   - Browser BOM
     - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
 
-* Lesson 11
+* Lesson 12
   - JS HTML DOM
     - [Introduction](https://en.wikibooks.org/wiki/JavaScript/Introduction_to_the_Document_Object_Model_(DOM))
     - [Finding elements](https://en.wikibooks.org/wiki/JavaScript/Finding_elements)
@@ -77,7 +80,7 @@ Happy learning 😉
     - [Lessons Series](https://www.w3schools.com/js/js_htmldom.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214786358-876cc955-ac02-45ff-9531-b45f35b281c5.png)
 
-* Lesson 12
+* Lesson 13
     - Best practices
       - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
       - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
