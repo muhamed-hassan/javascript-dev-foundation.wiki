@@ -8,6 +8,9 @@ Happy learning 😉
 
 ### Lessons:
 
+* Lesson 1
+  - 
+
 - ...
   - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into JavaScript code)
     - Concepts:
