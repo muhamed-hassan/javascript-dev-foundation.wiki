@@ -42,25 +42,35 @@ Happy learning 😉
     - [What are Classes?](https://www.w3schools.com/js/js_classes.asp)
       - [Lessons Series](https://www.w3schools.com/js/js_class_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214782005-10008f52-1a93-4e70-aaf1-7c55ec2a6a73.png)
-    - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
-      - [Lessons Series](https://www.w3schools.com/js/js_json_intro.asp) 
+
+* Lesson 7
+  - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
+    - [Lessons Series](https://www.w3schools.com/js/js_json_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214784300-61870f37-1eaf-4763-b783-f8a91b12117a.png)
-    - AJAX
-      - [Lessons Series](https://www.w3schools.com/js/js_ajax_intro.asp) 
+
+* Lesson 8
+  - AJAX
+    - [Lessons Series](https://www.w3schools.com/js/js_ajax_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785130-f67099a2-e0a0-41d3-8061-0d82867617cd.png)
-    - Browser BOM
-      - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
+
+* Lesson 9
+  - Browser BOM
+    - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
-    - JS HTML DOM
-      - [Introduction](https://en.wikibooks.org/wiki/JavaScript/Introduction_to_the_Document_Object_Model_(DOM))
-      - [Finding elements](https://en.wikibooks.org/wiki/JavaScript/Finding_elements)
-      - [Changing elements](https://en.wikibooks.org/wiki/JavaScript/Changing_elements)
-      - [Adding elements](https://en.wikibooks.org/wiki/JavaScript/Adding_elements)
-      - [Removing elements](https://en.wikibooks.org/wiki/JavaScript/Removing_elements)
-      - [Restructure the DOM tree](https://en.wikibooks.org/wiki/JavaScript/Restructure_DOM)
-      - [Changing element styles](https://en.wikibooks.org/wiki/JavaScript/Changing_element_styles)
-      - [Lessons Series](https://www.w3schools.com/js/js_htmldom.asp) 
+
+* Lesson 10
+  - JS HTML DOM
+    - [Introduction](https://en.wikibooks.org/wiki/JavaScript/Introduction_to_the_Document_Object_Model_(DOM))
+    - [Finding elements](https://en.wikibooks.org/wiki/JavaScript/Finding_elements)
+    - [Changing elements](https://en.wikibooks.org/wiki/JavaScript/Changing_elements)
+    - [Adding elements](https://en.wikibooks.org/wiki/JavaScript/Adding_elements)
+    - [Removing elements](https://en.wikibooks.org/wiki/JavaScript/Removing_elements)
+    - [Restructure the DOM tree](https://en.wikibooks.org/wiki/JavaScript/Restructure_DOM)
+    - [Changing element styles](https://en.wikibooks.org/wiki/JavaScript/Changing_element_styles)
+    - [Lessons Series](https://www.w3schools.com/js/js_htmldom.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214786358-876cc955-ac02-45ff-9531-b45f35b281c5.png)
+
+* Lesson 11
     - Best practices
       - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
       - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
