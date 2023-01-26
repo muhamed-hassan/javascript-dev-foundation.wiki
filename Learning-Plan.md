@@ -9,7 +9,15 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - 
+  - [JavaScript within HTML](https://en.wikibooks.org/wiki/JavaScript/JavaScript_within_HTML)
+
+* Lesson 2
+  - [Data types](https://en.wikibooks.org/wiki/JavaScript/Data_types)
+    - [Primitives](https://en.wikibooks.org/wiki/JavaScript/Primitive_data_types)
+    - [Variables](https://en.wikibooks.org/wiki/JavaScript/Variables)
+
+* Lesson 3
+
 
 - ...
   - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into JavaScript code)
