@@ -9,3 +9,5 @@
 * Web Page Structuring 
   - [HTML](https://www.w3schools.com/html/) 
   - [CSS](https://www.w3schools.com/css/)
+
+* [Foundation of JavaScript Programming Language](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Learning-Plan)
