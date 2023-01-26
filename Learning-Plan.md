@@ -67,6 +67,7 @@ Happy learning 😉
     - [Removing elements](https://en.wikibooks.org/wiki/JavaScript/Removing_elements)
     - [Restructure the DOM tree](https://en.wikibooks.org/wiki/JavaScript/Restructure_DOM)
     - [Changing element styles](https://en.wikibooks.org/wiki/JavaScript/Changing_element_styles)
+    - [Event handling](https://en.wikibooks.org/wiki/JavaScript/Event_handling)
     - [Lessons Series](https://www.w3schools.com/js/js_htmldom.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214786358-876cc955-ac02-45ff-9531-b45f35b281c5.png)
 
