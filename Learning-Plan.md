@@ -12,7 +12,7 @@ Happy learning 😉
   - [JavaScript within HTML](https://en.wikibooks.org/wiki/JavaScript/JavaScript_within_HTML)
 
 * Lesson 2
-  - [Data types](https://en.wikibooks.org/wiki/JavaScript/Data_types)
+  - [Data types](https://www.w3schools.com/js/js_datatypes.asp)
     - [Primitives](https://en.wikibooks.org/wiki/JavaScript/Primitive_data_types)
     - [Variables](https://en.wikibooks.org/wiki/JavaScript/Variables)
 
