@@ -18,6 +18,7 @@ Happy learning 😉
 
 * Lesson 3
   - [Operators](https://en.wikibooks.org/wiki/JavaScript/Operators)
+  - [Precedence](https://www.w3schools.com/js/js_precedence.asp)
 
 * Lesson 4
   - Flow of Control
