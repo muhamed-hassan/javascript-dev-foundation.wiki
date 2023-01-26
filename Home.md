@@ -18,9 +18,9 @@
 
 * [JavaScript Programming Language - Wiki-Overview](https://en.wikipedia.org/wiki/JavaScript)
 
-* [HTML](https://en.wikibooks.org/wiki/HyperText_Markup_Language)
+* [HTML - Wiki-Book](https://en.wikibooks.org/wiki/HyperText_Markup_Language)
 
-* [CSS](https://en.wikibooks.org/wiki/Cascading_Style_Sheets)
+* [CSS - Wiki-Book](https://en.wikibooks.org/wiki/Cascading_Style_Sheets)
 
 * [JavaScript Programming Language - Wiki-Book](https://en.wikibooks.org/wiki/JavaScript)
 
