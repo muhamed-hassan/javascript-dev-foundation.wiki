@@ -24,16 +24,18 @@ Happy learning 😉
     - [Control Structures](https://en.wikibooks.org/wiki/JavaScript/Control_structures)
     - [Loops](https://en.wikibooks.org/wiki/JavaScript/Loops)
 
+* Lesson 5
+  - [Functions](https://en.wikibooks.org/wiki/JavaScript/Functions)
+    - [Lessons Series](https://www.w3schools.com/js/js_function_definition.asp) 
+![image](https://user-images.githubusercontent.com/17825804/214781807-be4ec293-cc08-4636-86fe-05119cbfdb1b.png)
+
 - ...
   - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into JavaScript code)
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
       - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
       - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
-      - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
-    - Functions
-      - [Lessons Series](https://www.w3schools.com/js/js_function_definition.asp) 
-![image](https://user-images.githubusercontent.com/17825804/214781807-be4ec293-cc08-4636-86fe-05119cbfdb1b.png)
+      - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)      
     - [What are Objects?](https://www.w3schools.com/js/js_objects.asp)
       - [Lessons Series](https://www.w3schools.com/js/js_object_definition.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214781544-5b19b56b-9885-4f70-9f8d-b3d60602dab2.png)
