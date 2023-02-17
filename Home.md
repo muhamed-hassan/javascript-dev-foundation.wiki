@@ -1,3 +1,7 @@
+![637ef1f502c0f83324cbf1ad_ABM College Web developer main](https://user-images.githubusercontent.com/17825804/219612527-1b72cd11-7791-4d42-a4f1-e5543e95535d.jpg)
+
+***
+
 # Warning ⚠️:
 
 The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as a [Junior JavaScript Developer [Web Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization).
