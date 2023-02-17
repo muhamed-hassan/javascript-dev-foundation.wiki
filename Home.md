@@ -39,3 +39,11 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 ***
 
 Happy coding with [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code) 😍
+
+![1_Ayci81yc5KePOx6N7dWf3Q](https://user-images.githubusercontent.com/17825804/219581567-ec3eefd1-777f-4f23-8123-a2e1a9ee9423.jpeg)
+
+![NiSaO](https://user-images.githubusercontent.com/17825804/219581634-4331c217-8421-4a4a-ab0d-03589520eb0b.png)
+
+![qMoxC](https://user-images.githubusercontent.com/17825804/219581666-bbb5d721-99f1-49a7-9de0-b5deb34cc046.png)
+
+
