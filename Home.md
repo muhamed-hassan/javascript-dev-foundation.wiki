@@ -4,11 +4,11 @@
 
 # Warning ⚠️:
 
-The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as a [Junior JavaScript Developer [Web Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Developers-%5BWeb-Frontend%5D).
+The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as a **Junior JavaScript Developer [Web Frontend]**.
 
 ***
 
-# Base to start as a Junior JavaScript Developer [Web Frontend]:
+# Base to start:
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
   - Put focus on:
