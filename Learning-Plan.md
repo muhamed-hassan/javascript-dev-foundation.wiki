@@ -99,4 +99,5 @@ Happy learning 😉
       - [JavaScript Errors](https://www.w3schools.com/js/js_errors.asp)
       - [JavaScript Debugging](https://www.w3schools.com/js/js_debugging.asp)
       - [Comments](https://www.w3schools.com/js/js_comments.asp)
-      - [Regex](https://www.w3schools.com/js/js_regexp.asp)
+      - [Overview on regular expressions](https://en.wikipedia.org/wiki/Regular_expression)
+        - [Regex in JavaScript](https://www.w3schools.com/js/js_regexp.asp)
