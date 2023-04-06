@@ -54,6 +54,8 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 
 Happy coding with [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code) 😍
 
+***
+
 ![visual-studio-code-logo-png-transparent](https://user-images.githubusercontent.com/17825804/219605589-1815dfab-8f04-41a7-890b-cfdc2e3fecaa.png)
 
 ![1_Ayci81yc5KePOx6N7dWf3Q](https://user-images.githubusercontent.com/17825804/219581567-ec3eefd1-777f-4f23-8123-a2e1a9ee9423.jpeg)
