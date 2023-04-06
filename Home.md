@@ -4,7 +4,7 @@
 
 # Warning ⚠️:
 
-The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as a [Junior JavaScript Developer [Web Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization).
+The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as a [Junior JavaScript Developer [Web Frontend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-JavaScript-Developers-%5BWeb-Frontend%5D).
 
 ***
 
@@ -45,6 +45,8 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 * [JavaScript runner AKA engine](https://en.wikipedia.org/wiki/JavaScript_engine)
   - Inside [Nodejs](https://en.wikipedia.org/wiki/Node.js) server that used to run the deployed JavaScript applications which utilizes [React](https://en.wikipedia.org/wiki/React_(software)) as a development framework
   - Inside [Web browser](https://en.wikipedia.org/wiki/Web_browser) that is used to run plain JavaScript applications as running the code from the console tab
+
+* [Legal and Ethical Development Specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
 
 ***
 
