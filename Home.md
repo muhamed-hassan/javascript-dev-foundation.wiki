@@ -44,8 +44,6 @@ The main objective of this repository is to qualify yourself by getting `hands-o
   - Inside [Nodejs](https://en.wikipedia.org/wiki/Node.js) server that used to run the deployed JavaScript applications which utilizes [React](https://en.wikipedia.org/wiki/React_(software)) as a development framework
   - Inside [Web browser](https://en.wikipedia.org/wiki/Web_browser) that is used to run plain JavaScript applications as running the code from the console tab
 
-* [Legal and Ethical Development Specialization](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
-
 ***
 
 If you're a computer science undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
