@@ -27,8 +27,13 @@ Happy learning 😉
 
 * Lesson 4
   - Flow of Control
-    - [Control Structures](https://en.wikibooks.org/wiki/JavaScript/Control_structures)
-    - [Loops](https://en.wikibooks.org/wiki/JavaScript/Loops)
+    - Conditionals (if, if-else, switch)
+      - [if, else, and else if](https://www.w3schools.com/js/js_if_else.asp)
+      - [Switch](https://www.w3schools.com/js/js_switch.asp)
+    - Loops (while, do-while, for)
+      - [for](https://www.w3schools.com/js/js_loop_for.asp)
+      - [while](https://www.w3schools.com/js/js_loop_while.asp)
+      - [break and continue](https://www.w3schools.com/js/js_break.asp)
 
 * Lesson 5
   - [Scope](https://www.w3schools.com/js/js_scope.asp)
