@@ -60,34 +60,33 @@ Happy learning 😉
     - [Lessons Series](https://www.w3schools.com/js/js_object_definition.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214781544-5b19b56b-9885-4f70-9f8d-b3d60602dab2.png)
   - [What are Classes?](https://www.w3schools.com/js/js_classes.asp)
-    - [Lessons Series](https://www.w3schools.com/js/js_class_intro.asp) 
-![image](https://user-images.githubusercontent.com/17825804/214782005-10008f52-1a93-4e70-aaf1-7c55ec2a6a73.png)
+    - [More details](https://www.w3schools.com/js/js_class_intro.asp) 
 
-* Lesson 10
+* Lesson 11
   - Object Oriented Programming AKA Modeling real world problems into mental models which will be translated later into JavaScript code
     - Concepts:
       - Abstraction, 
       - Inheritance, 
+        - [More details](https://www.w3schools.com/js/js_class_inheritance.asp)
       - Polymorphism, 
       - Encapsulation
 
-
-* Lesson 11
+* Lesson 12
   - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
     - [Lessons Series](https://www.w3schools.com/js/js_json_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214784300-61870f37-1eaf-4763-b783-f8a91b12117a.png)
 
-* Lesson 12
+* Lesson 13
   - AJAX
     - [Lessons Series](https://www.w3schools.com/js/js_ajax_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785130-f67099a2-e0a0-41d3-8061-0d82867617cd.png)
 
-* Lesson 13
+* Lesson 14
   - Browser BOM
     - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
 
-* Lesson 14
+* Lesson 15
   - JS HTML DOM
     - [Introduction](https://en.wikibooks.org/wiki/JavaScript/Introduction_to_the_Document_Object_Model_(DOM))
     - [Finding elements](https://en.wikibooks.org/wiki/JavaScript/Finding_elements)
@@ -100,7 +99,7 @@ Happy learning 😉
     - [Lessons Series](https://www.w3schools.com/js/js_htmldom.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214786358-876cc955-ac02-45ff-9531-b45f35b281c5.png)
 
-* Lesson 15
+* Lesson 16
     - Best practices
       - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
       - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
