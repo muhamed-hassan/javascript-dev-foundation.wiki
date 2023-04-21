@@ -19,6 +19,7 @@ Happy learning 😉
   - [Data types](https://www.w3schools.com/js/js_datatypes.asp)
     - [Primitives](https://en.wikibooks.org/wiki/JavaScript/Primitive_data_types)
     - [Variables](https://en.wikibooks.org/wiki/JavaScript/Variables)
+    - [Type casting](https://www.w3schools.com/js/js_type_conversion.asp)
 
 * Lesson 3
   - [Operators](https://en.wikibooks.org/wiki/JavaScript/Operators)
@@ -50,12 +51,12 @@ Happy learning 😉
 ![image](https://user-images.githubusercontent.com/17825804/214781807-be4ec293-cc08-4636-86fe-05119cbfdb1b.png)
 
 * Lesson 10
-  - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) (Modeling real world problems into mental models which will be translated later into JavaScript code)
+  - Object Oriented Programming AKA Modeling real world problems into mental models which will be translated later into JavaScript code
     - Concepts:
-      - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_Abstraction), 
-      - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
-      - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
-      - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)      
+      - Abstraction, 
+      - Inheritance, 
+      - Polymorphism, 
+      - Encapsulation
     - [What are Objects?](https://www.w3schools.com/js/js_objects.asp)
       - [Lessons Series](https://www.w3schools.com/js/js_object_definition.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214781544-5b19b56b-9885-4f70-9f8d-b3d60602dab2.png)
