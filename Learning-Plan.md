@@ -13,17 +13,18 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - [JavaScript within HTML](https://en.wikibooks.org/wiki/JavaScript/JavaScript_within_HTML)
+  - [Hello world to JavaScript](https://www.w3schools.com/js/js_intro.asp)
 
 * Lesson 2
   - [Data types](https://www.w3schools.com/js/js_datatypes.asp)
-    - [Primitives](https://en.wikibooks.org/wiki/JavaScript/Primitive_data_types)
-    - [Variables](https://en.wikibooks.org/wiki/JavaScript/Variables)
+    - [Variables](https://www.w3schools.com/js/js_variables.asp)
     - [Type casting](https://www.w3schools.com/js/js_type_conversion.asp)
 
 * Lesson 3
-  - [Operators](https://en.wikibooks.org/wiki/JavaScript/Operators)
-  - [Precedence](https://www.w3schools.com/js/js_precedence.asp)
+  - [Operators](https://www.w3schools.com/js/js_operators.asp)
+    - Arithmetic
+    - Comparison
+    - Logical
 
 * Lesson 4
   - Flow of Control
@@ -39,10 +40,8 @@ Happy learning 😉
   - [Scope](https://www.w3schools.com/js/js_scope.asp)
 
 * Lesson 6
-  - Arrays
-    - [Introduction](https://www.w3schools.com/js/js_arrays.asp)
+  - [Arrays](https://www.w3schools.com/js/js_arrays.asp)
     - [Built-in Functions](https://www.w3schools.com/js/js_array_methods.asp)
-    - [Sorting](https://www.w3schools.com/js/js_array_sort.asp)
 
 * Lesson 7
   - [Sets](https://www.w3schools.com/js/js_sets.asp)
