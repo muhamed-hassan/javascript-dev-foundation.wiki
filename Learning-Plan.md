@@ -81,12 +81,12 @@ Happy learning 😉
 ![image](https://user-images.githubusercontent.com/17825804/214785130-f67099a2-e0a0-41d3-8061-0d82867617cd.png)
 
 * Lesson 14
-  - [Browser BOM](https://en.wikipedia.org/wiki/Browser_Object_Model)
+  - [Browser Object Model = BOM](https://en.wikipedia.org/wiki/Browser_Object_Model)
     - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
 
 * Lesson 15
-  - [JS HTML DOM](https://en.wikipedia.org/wiki/Document_Object_Model)
+  - [Document Object Model = DOM](https://en.wikipedia.org/wiki/Document_Object_Model)
     - [Introduction](https://en.wikibooks.org/wiki/JavaScript/Introduction_to_the_Document_Object_Model_(DOM))
     - [Finding elements](https://en.wikibooks.org/wiki/JavaScript/Finding_elements)
     - [Changing elements](https://en.wikibooks.org/wiki/JavaScript/Changing_elements)
