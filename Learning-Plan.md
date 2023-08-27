@@ -62,13 +62,13 @@ Happy learning 😉
     - [More details](https://www.w3schools.com/js/js_class_intro.asp) 
 
 * Lesson 11
-  - Object Oriented Programming AKA Modeling real world problems into mental models which will be translated later into JavaScript code
+  - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) AKA Modeling real world problems into mental models which will be translated later into JavaScript code
     - Concepts:
-      - Abstraction, 
-      - Inheritance, 
+      - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_abstraction), 
+      - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
         - [More details](https://www.w3schools.com/js/js_class_inheritance.asp)
-      - Polymorphism, 
-      - Encapsulation
+      - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
+      - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
 
 * Lesson 12
   - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
