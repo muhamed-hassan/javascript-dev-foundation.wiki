@@ -67,10 +67,8 @@ Happy coding with [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code
 ***
 ***
 
-[`client-side`](https://github.com/muhamed-hassan/file-handling-example/tree/master/client-side) example is made to demonstrate a primitive example that justifies using React as a high level abstraction instead of simple functionalities from plain JavaScript.
+[`web-frontend-poc-in-js`](https://github.com/muhamed-hassan/web-frontend-poc-in-js) is made to demonstrate a primitive example that justifies using **React** as a high level abstraction instead of simple functionalities from plain JavaScript.
 
-Check the [3rd point](https://github.com/muhamed-hassan/file-handling-example/wiki/How-to-run) that let you run this primitive example and connect it with backend via live calls upon need.
-
-**`In action:`** You are concerned with [one layer only](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components) from the architecture as mentioned before. Just check the web-frontend segment.
+**`In action:`** You are concerned with [**one tier ONLY**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components) of the architecture as mentioned before. Just check the web-frontend segment.
 
 
