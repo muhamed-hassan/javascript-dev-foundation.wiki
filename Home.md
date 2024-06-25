@@ -11,10 +11,6 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
-  - Put focus on:
-    - [Lists](https://en.wikipedia.org/wiki/List_(abstract_data_type)) 
-    - [Sets](https://en.wikipedia.org/wiki/Set_(abstract_data_type))
-    - [Maps](https://en.wikipedia.org/wiki/Associative_array)
 
 * Web Page Structuring 
   - [HTML](https://www.w3schools.com/html/) 
@@ -35,6 +31,8 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 * [JavaScript Programming Language - Wiki-Book](https://en.wikibooks.org/wiki/JavaScript)
 
 * [Computing](https://en.wikipedia.org/wiki/Computing)
+
+* [REST](https://en.wikipedia.org/wiki/REST)
 
 * [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
 
