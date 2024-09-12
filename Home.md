@@ -71,6 +71,12 @@ Happy coding with [VS Code IDE](https://en.wikipedia.org/wiki/Visual_Studio_Code
 
 ![qMoxC](https://user-images.githubusercontent.com/17825804/219581666-bbb5d721-99f1-49a7-9de0-b5deb34cc046.png)
 
+
+***
+***
+
+Nice VS-Code extenstion to try which is called [live-server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) to check files individually as HTML, CSS and JavaScript before moving completely to React.
+
 ***
 ***
 
