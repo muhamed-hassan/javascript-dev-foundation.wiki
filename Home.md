@@ -89,4 +89,7 @@ Nice VS-Code extenstion to try which is called [live-server](https://marketplace
 
 **`In action:`** You are concerned with [**one tier ONLY**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components) of the architecture as mentioned before. Just check the web-frontend segment.
 
+***
+***
 
+[Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
