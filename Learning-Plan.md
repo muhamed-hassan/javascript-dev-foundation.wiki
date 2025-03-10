@@ -111,6 +111,6 @@ Happy learning 😉
 
 * Lesson 17
   - Memory management
-    - What is the GC?
+    - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the stack?
     - What is the heap?
