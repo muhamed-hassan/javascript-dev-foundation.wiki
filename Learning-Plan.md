@@ -108,3 +108,9 @@ Happy learning 😉
       - [Comments](https://www.w3schools.com/js/js_comments.asp)
       - [Overview on regular expressions](https://en.wikipedia.org/wiki/Regular_expression)
         - [Regex in JavaScript](https://www.w3schools.com/js/js_regexp.asp)
+
+* Lesson 17
+  - Memory management
+    - What is the GC?
+    - What is the stack?
+    - What is the heap?
