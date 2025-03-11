@@ -1,1 +1,5 @@
-TODO
+# Example:
+
+```
+var variableName = 10;
+```
