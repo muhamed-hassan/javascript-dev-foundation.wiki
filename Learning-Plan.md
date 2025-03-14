@@ -114,3 +114,8 @@ Happy learning 😉
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Heap)?
+
+***
+***
+
+![1700728-Linus-Torvalds-Quote-Talk-is-cheap-Show-me-the-code](https://github.com/user-attachments/assets/7ca13f37-fc54-4576-88a7-5f68be1eb0f3)
