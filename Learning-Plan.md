@@ -13,6 +13,7 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
+  - [Overview](https://en.wikipedia.org/wiki/JavaScript)
   - [Hello world to JavaScript](https://www.w3schools.com/js/js_intro.asp)
 
 * Lesson 2
