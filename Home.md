@@ -12,32 +12,24 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
 
+* [Foundation of JavaScript Programming Language](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Learning-Plan)
+  - [Lab exercises](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Lab-exercises-of-Javascript)
+
 * Web Page Structuring 
   - [HTML](https://www.w3schools.com/html/) 
   - [CSS](https://www.w3schools.com/css/)
-
-* [Foundation of JavaScript Programming Language](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Learning-Plan)
-  - [Lab exercises](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Lab-exercises-of-Javascript)
 
 ***
 
 # References:
 
-* [JavaScript Programming Language - Wiki-Overview](https://en.wikipedia.org/wiki/JavaScript)
+* JavaScript programming language
+  - [JavaScript Programming Language - Wikibook](https://en.wikibooks.org/wiki/JavaScript)
+  - [Beginning JavaScript](https://drive.google.com/file/d/1RLP7cOwAqX5B6NAC2cUXiYQ7MLtf2b4A/view?usp=sharing)
 
-* [HTML - Wiki-Book](https://en.wikibooks.org/wiki/HyperText_Markup_Language)
+* [HTML - Wikibook](https://en.wikibooks.org/wiki/HyperText_Markup_Language)
 
-* [CSS - Wiki-Book](https://en.wikibooks.org/wiki/Cascading_Style_Sheets)
-
-* [JavaScript Programming Language - Wiki-Book](https://en.wikibooks.org/wiki/JavaScript)
-
-* [Beginning JavaScript](https://drive.google.com/file/d/1RLP7cOwAqX5B6NAC2cUXiYQ7MLtf2b4A/view?usp=sharing)
-
-* [Computing](https://en.wikipedia.org/wiki/Computing)
-
-* [REST](https://en.wikipedia.org/wiki/REST)
-
-* [Computer Science](https://en.wikipedia.org/wiki/Computer_science)
+* [CSS - Wikibook](https://en.wikibooks.org/wiki/Cascading_Style_Sheets)
 
 * [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
