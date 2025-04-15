@@ -118,6 +118,9 @@ Happy learning 😉
     - What is the [stack](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Heap)?
 
+* Lesson 18
+  - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
+
 ***
 ***
 
