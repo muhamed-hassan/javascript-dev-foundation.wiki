@@ -78,17 +78,11 @@ Happy learning 😉
 ![image](https://user-images.githubusercontent.com/17825804/214784300-61870f37-1eaf-4763-b783-f8a91b12117a.png)
 
 * Lesson 13
-  - [AJAX](https://en.wikipedia.org/wiki/Ajax_(programming))
-    - [Lessons Series](https://www.w3schools.com/js/js_ajax_intro.asp) 
-![image](https://user-images.githubusercontent.com/17825804/214785130-f67099a2-e0a0-41d3-8061-0d82867617cd.png)
-    - [AJAX in action](https://github.com/muhamed-hassan/js-web-client/blob/master/integration/HttpClient.js)
-  
-* Lesson 14
   - [Browser Object Model = BOM](https://en.wikipedia.org/wiki/Browser_Object_Model)
     - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
 
-* Lesson 15
+* Lesson 14
   - [Document Object Model = DOM](https://en.wikipedia.org/wiki/Document_Object_Model)
     - [Introduction](https://en.wikibooks.org/wiki/JavaScript/Introduction_to_the_Document_Object_Model_(DOM))
     - [Finding elements](https://en.wikibooks.org/wiki/JavaScript/Finding_elements)
@@ -101,7 +95,7 @@ Happy learning 😉
     - [Lessons Series](https://www.w3schools.com/js/js_htmldom.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214786358-876cc955-ac02-45ff-9531-b45f35b281c5.png)
 
-* Lesson 16
+* Lesson 15
     - Best practices
       - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
       - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
@@ -112,13 +106,13 @@ Happy learning 😉
       - [Overview on regular expressions](https://en.wikipedia.org/wiki/Regular_expression)
         - [Regex in JavaScript](https://www.w3schools.com/js/js_regexp.asp)
 
-* Lesson 17
+* Lesson 16
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Heap)?
 
-* Lesson 18
+* Lesson 17
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
 ***
