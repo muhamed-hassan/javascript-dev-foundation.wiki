@@ -1,4 +1,4 @@
-![637ef1f502c0f83324cbf1ad_ABM College Web developer main](https://user-images.githubusercontent.com/17825804/219612527-1b72cd11-7791-4d42-a4f1-e5543e95535d.jpg)
+
 
 ***
 
@@ -27,17 +27,11 @@ The main objective of this repository is to qualify yourself by getting `hands-o
   - [JavaScript Programming Language - Wikibook](https://en.wikibooks.org/wiki/JavaScript)
   - [Beginning JavaScript](https://drive.google.com/file/d/1RLP7cOwAqX5B6NAC2cUXiYQ7MLtf2b4A/view?usp=sharing)
 
-* [HTML - Wikibook](https://en.wikibooks.org/wiki/HyperText_Markup_Language)
-
-* [CSS - Wikibook](https://en.wikibooks.org/wiki/Cascading_Style_Sheets)
-
 * [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
 * [JavaScript runner AKA engine](https://en.wikipedia.org/wiki/JavaScript_engine)
   - Inside [Nodejs](https://en.wikipedia.org/wiki/Node.js) server that used to run the deployed JavaScript applications which utilizes [React](https://en.wikipedia.org/wiki/React_(software)) as a development framework
   - Inside [Web browser](https://en.wikipedia.org/wiki/Web_browser) that is used to run plain JavaScript applications as running the code from the console tab
-
-* [Overview over XML to understand how tags work and similar things](https://en.wikipedia.org/wiki/XML)
 
 ***
 
