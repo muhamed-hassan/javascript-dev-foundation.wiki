@@ -37,7 +37,18 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 
 ***
 
-# Happy coding with [VS Code IDE](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Working-with-VS-Code) 😍
+# Tools:
+
+* Happy coding with [VS Code IDE](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Working-with-VS-Code) 😍
+
+* Get yourself familiar with the [command prompt](https://en.wikipedia.org/wiki/Cmd.exe)
+  - to get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
+
+* [Git](https://github.com/muhamed-hassan/code_review_guideline/wiki/work%E2%80%90routine)
+
+***
+
+After mastering the basics of Javascript programming language, you can start with this [web-frontend program](https://github.com/muhamed-hassan/js-web-frontend-program).
 
 ***
 ***
