@@ -15,10 +15,6 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 * [Foundation of JavaScript Programming Language](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Learning-Plan)
   - [Lab exercises](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Lab-exercises-of-Javascript)
 
-* Web Page Structuring 
-  - [HTML](https://www.w3schools.com/html/) 
-  - [CSS](https://www.w3schools.com/css/)
-
 ***
 
 # References:
