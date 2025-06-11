@@ -4,6 +4,13 @@
 
 ***
 
+# JavaScript programming language manufacturing purpose:
+
+Developing Web-frontend applications.
+
+***
+***
+
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉
