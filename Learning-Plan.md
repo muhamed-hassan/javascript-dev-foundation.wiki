@@ -6,7 +6,7 @@
 
 # JavaScript programming language manufacturing purpose:
 
-Developing Web-frontend applications.
+Developing web-frontend applications.
 
 ***
 ***
