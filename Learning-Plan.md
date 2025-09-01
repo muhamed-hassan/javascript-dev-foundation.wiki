@@ -48,28 +48,25 @@ Happy learning 😉
   - [Scope](https://www.w3schools.com/js/js_scope.asp)
 
 * Lesson 6
-  - [Arrays](https://www.w3schools.com/js/js_arrays.asp)
-    - [Built-in Functions](https://www.w3schools.com/js/js_array_methods.asp)
+  - Data structures
+    - [Arrays](https://www.w3schools.com/js/js_arrays.asp)
+      - [Built-in Functions](https://www.w3schools.com/js/js_array_methods.asp)
+    - [Sets](https://www.w3schools.com/js/js_sets.asp)
+    - [Maps](https://www.w3schools.com/js/js_maps.asp)
 
 * Lesson 7
-  - [Sets](https://www.w3schools.com/js/js_sets.asp)
-
-* Lesson 8
-  - [Maps](https://www.w3schools.com/js/js_maps.asp)
-
-* Lesson 9
   - [Functions](https://en.wikibooks.org/wiki/JavaScript/Functions)
     - [Lessons Series](https://www.w3schools.com/js/js_function_definition.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214781807-be4ec293-cc08-4636-86fe-05119cbfdb1b.png)
 
-* Lesson 10
+* Lesson 8
   - [What are Objects?](https://www.w3schools.com/js/js_objects.asp)
     - [Lessons Series](https://www.w3schools.com/js/js_object_definition.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214781544-5b19b56b-9885-4f70-9f8d-b3d60602dab2.png)
   - [What are Classes?](https://www.w3schools.com/js/js_classes.asp)
     - [More details](https://www.w3schools.com/js/js_class_intro.asp) 
 
-* Lesson 11
+* Lesson 9
   - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) AKA Modeling real world problems into mental models which will be translated later into JavaScript code
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_abstraction), 
@@ -79,17 +76,17 @@ Happy learning 😉
       - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
   - Software engineering [[Class diagram](https://en.wikipedia.org/wiki/Class_diagram)]
 
-* Lesson 12
+* Lesson 10
   - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
     - [Lessons Series](https://www.w3schools.com/js/js_json_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214784300-61870f37-1eaf-4763-b783-f8a91b12117a.png)
 
-* Lesson 13
+* Lesson 11
   - [Browser Object Model = BOM](https://en.wikipedia.org/wiki/Browser_Object_Model)
     - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
 
-* Lesson 14
+* Lesson 12
   - [Document Object Model = DOM](https://en.wikipedia.org/wiki/Document_Object_Model)
     - [Introduction](https://en.wikibooks.org/wiki/JavaScript/Introduction_to_the_Document_Object_Model_(DOM))
     - [Finding elements](https://en.wikibooks.org/wiki/JavaScript/Finding_elements)
@@ -102,7 +99,7 @@ Happy learning 😉
     - [Lessons Series](https://www.w3schools.com/js/js_htmldom.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214786358-876cc955-ac02-45ff-9531-b45f35b281c5.png)
 
-* Lesson 15
+* Lesson 13
     - Best practices
       - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
       - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
@@ -113,13 +110,13 @@ Happy learning 😉
       - [Overview on regular expressions](https://en.wikipedia.org/wiki/Regular_expression)
         - [Regex in JavaScript](https://www.w3schools.com/js/js_regexp.asp)
 
-* Lesson 16
+* Lesson 14
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Heap)?
 
-* Lesson 17
+* Lesson 15
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
 ***
