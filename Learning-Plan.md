@@ -122,13 +122,6 @@ Happy learning 😉
 * Lesson 17
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
-* Lesson 18
-  - OS topics about files handling:
-    - What is a [file](https://en.wikipedia.org/wiki/File_system)?
-    - What is a [file format](https://en.wikipedia.org/wiki/File_format)?
-    - What is a [file extension](https://en.wikipedia.org/wiki/Filename_extension)?
-  - File handling using programming:
-
 ***
 ***
 
