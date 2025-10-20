@@ -7,10 +7,15 @@
 The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as a **Junior JavaScript Developer [Web Frontend]**.
 
 ***
+***
 
-# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
+# Prerequisites:
 
 * [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
+
+***
+
+# [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Foundation of JavaScript Programming Language](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Learning-Plan)
   - [Lab exercises](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Lab-exercises-of-Javascript)
@@ -22,12 +27,6 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 * JavaScript programming language
   - [JavaScript Programming Language - Wikibook](https://en.wikibooks.org/wiki/JavaScript)
   - [Beginning JavaScript](https://drive.google.com/file/d/1RLP7cOwAqX5B6NAC2cUXiYQ7MLtf2b4A/view?usp=sharing)
-
-* [Debugging](https://en.wikipedia.org/wiki/Debugging) and [debugger](https://en.wikipedia.org/wiki/Debugger) usage with an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)
-
-* [JavaScript runner AKA engine](https://en.wikipedia.org/wiki/JavaScript_engine)
-  - Inside [Nodejs](https://en.wikipedia.org/wiki/Node.js) server that used to run the deployed JavaScript applications which utilizes [React](https://en.wikipedia.org/wiki/React_(software)) as a development framework
-  - Inside [Web browser](https://en.wikipedia.org/wiki/Web_browser) that is used to run plain JavaScript applications as running the code from the console tab
 
 ***
 
