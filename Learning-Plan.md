@@ -119,6 +119,11 @@ Happy learning 😉
 * Lesson 15
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
+* Lesson 16
+  - [JavaScript runner AKA engine](https://en.wikipedia.org/wiki/JavaScript_engine)
+    - Inside [Nodejs](https://en.wikipedia.org/wiki/Node.js) server that used to run the deployed JavaScript applications which utilizes [React](https://en.wikipedia.org/wiki/React_(software)) as a development framework
+    - Inside [Web browser](https://en.wikipedia.org/wiki/Web_browser) that is used to run plain JavaScript applications as running the code from the console tab
+
 ***
 ***
 
