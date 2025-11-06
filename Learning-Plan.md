@@ -36,12 +36,12 @@ Happy learning 😉
 
 * Lesson 4
   - Flow of Control
-    - Conditionals (if, if-else, switch)
-      - [if, else, and else if](https://www.w3schools.com/js/js_if_else.asp)
+    - Conditionals
+      - [if](https://www.w3schools.com/js/js_if_else.asp)
       - [Switch](https://www.w3schools.com/js/js_switch.asp)
-    - Loops (while, do-while, for)
-      - [for](https://www.w3schools.com/js/js_loop_for.asp)
+    - Loops (while, for)
       - [while](https://www.w3schools.com/js/js_loop_while.asp)
+      - [for](https://www.w3schools.com/js/js_loop_for.asp)
       - [break and continue](https://www.w3schools.com/js/js_break.asp)
 
 * Lesson 5
@@ -56,18 +56,18 @@ Happy learning 😉
 
 * Lesson 7
   - [Functions](https://en.wikibooks.org/wiki/JavaScript/Functions)
-    - [Lessons Series](https://www.w3schools.com/js/js_function_definition.asp) 
+    - [Lessons series](https://www.w3schools.com/js/js_function_definition.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214781807-be4ec293-cc08-4636-86fe-05119cbfdb1b.png)
 
 * Lesson 8
-  - [What are Objects?](https://www.w3schools.com/js/js_objects.asp)
-    - [Lessons Series](https://www.w3schools.com/js/js_object_definition.asp) 
+  - [What are objects?](https://www.w3schools.com/js/js_objects.asp)
+    - [Lessons series](https://www.w3schools.com/js/js_object_definition.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214781544-5b19b56b-9885-4f70-9f8d-b3d60602dab2.png)
   - [What are Classes?](https://www.w3schools.com/js/js_classes.asp)
     - [More details](https://www.w3schools.com/js/js_class_intro.asp) 
 
 * Lesson 9
-  - [Object Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) AKA Modeling real world problems into mental models which will be translated later into JavaScript code
+  - [Object oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) AKA Modeling real world problems into mental models which will be translated later into JavaScript code
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_abstraction), 
       - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
@@ -77,13 +77,13 @@ Happy learning 😉
   - Software engineering [[Class diagram](https://en.wikipedia.org/wiki/Class_diagram)]
 
 * Lesson 10
-  - [Working with JSON.](https://www.w3schools.com/js/js_json.asp)
-    - [Lessons Series](https://www.w3schools.com/js/js_json_intro.asp) 
+  - [Working with JSON](https://www.w3schools.com/js/js_json.asp)
+    - [Lessons series](https://www.w3schools.com/js/js_json_intro.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214784300-61870f37-1eaf-4763-b783-f8a91b12117a.png)
 
 * Lesson 11
   - [Browser Object Model = BOM](https://en.wikipedia.org/wiki/Browser_Object_Model)
-    - [Lessons Series](https://www.w3schools.com/js/js_window.asp) 
+    - [Lessons series](https://www.w3schools.com/js/js_window.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
 
 * Lesson 12
@@ -96,7 +96,7 @@ Happy learning 😉
     - [Restructure the DOM tree](https://en.wikibooks.org/wiki/JavaScript/Restructure_DOM)
     - [Changing element styles](https://en.wikibooks.org/wiki/JavaScript/Changing_element_styles)
     - [Event handling](https://en.wikibooks.org/wiki/JavaScript/Event_handling)
-    - [Lessons Series](https://www.w3schools.com/js/js_htmldom.asp) 
+    - [Lessons series](https://www.w3schools.com/js/js_htmldom.asp) 
 ![image](https://user-images.githubusercontent.com/17825804/214786358-876cc955-ac02-45ff-9531-b45f35b281c5.png)
 
 * Lesson 13
