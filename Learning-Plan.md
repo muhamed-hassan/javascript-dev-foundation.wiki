@@ -13,6 +13,8 @@ Developing web-frontend applications.
 
 Open lessons by order, then check the added links to start on.
 
+[Check the references section](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki#references) to get more information about the required topics.
+
 Happy learning 😉
 
 ***
