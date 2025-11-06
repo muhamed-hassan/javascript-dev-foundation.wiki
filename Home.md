@@ -11,7 +11,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 # Prerequisites:
 
-* [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
+* [Foundation of data structures and algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
 
 ***
 
