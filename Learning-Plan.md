@@ -101,12 +101,13 @@ Happy learning 😉
 
 * Lesson 13
     - Best practices
-      - [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp) 
-      - [JavaScript Common Mistakes](https://www.w3schools.com/js/js_mistakes.asp)
-      - [JavaScript Performance](https://www.w3schools.com/js/js_performance.asp)
-      - [JavaScript Errors](https://www.w3schools.com/js/js_errors.asp)
-      - [JavaScript Debugging](https://www.w3schools.com/js/js_debugging.asp)
+      - [JavaScript style guide](https://www.w3schools.com/js/js_conventions.asp) 
+      - [JavaScript common mistakes](https://www.w3schools.com/js/js_mistakes.asp)
+      - [JavaScript performance](https://www.w3schools.com/js/js_performance.asp)
+      - [JavaScript errors](https://www.w3schools.com/js/js_errors.asp)
+      - [JavaScript debugging](https://www.w3schools.com/js/js_debugging.asp)
       - [Comments](https://www.w3schools.com/js/js_comments.asp)
+      - Reserved keywords
       - [Overview on regular expressions](https://en.wikipedia.org/wiki/Regular_expression)
         - [Regex in JavaScript](https://www.w3schools.com/js/js_regexp.asp)
 
