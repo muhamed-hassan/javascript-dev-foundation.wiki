@@ -25,14 +25,16 @@ Happy learning 😉
 
 * Lesson 2
   - [Data types](https://www.w3schools.com/js/js_datatypes.asp)
-    - [Variables](https://www.w3schools.com/js/js_variables.asp)
-    - [Type casting](https://www.w3schools.com/js/js_type_conversion.asp)
+  - [Variables](https://www.w3schools.com/js/js_variables.asp)
 
 * Lesson 3
   - [Operators](https://www.w3schools.com/js/js_operators.asp)
-    - Arithmetic
-    - Comparison
-    - Logical
+    - Assignment: `=`
+    - Arithmetic: `+, -, *, /, %`
+    - Comparison: `==, !=, >, >=, <, <=` 
+    - Logical: `&&, ||`
+    - Unary operators: `++, --`
+    - Operators precedence
 
 * Lesson 4
   - Flow of Control
@@ -50,7 +52,11 @@ Happy learning 😉
 * Lesson 6
   - Data structures
     - [Arrays](https://www.w3schools.com/js/js_arrays.asp)
-      - [Built-in Functions](https://www.w3schools.com/js/js_array_methods.asp)
+      - 1 dimensional array
+      - how to declare it
+      - how to initialize it
+      - how to loop through it
+      - [Built-in functions](https://www.w3schools.com/js/js_array_methods.asp)
     - [Sets](https://www.w3schools.com/js/js_sets.asp)
     - [Maps](https://www.w3schools.com/js/js_maps.asp)
 
