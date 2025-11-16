@@ -82,7 +82,7 @@ Happy learning 😉
         - [More details](https://www.w3schools.com/js/js_class_inheritance.asp)
       - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
       - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
-  - Software engineering [[Class diagram](https://en.wikipedia.org/wiki/Class_diagram)]
+  - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
 
 * Lesson 10
   - [Working with JSON](https://www.w3schools.com/js/js_json.asp)
