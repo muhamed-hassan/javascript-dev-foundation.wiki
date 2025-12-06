@@ -68,19 +68,21 @@ Happy learning 😉
 ![image](https://user-images.githubusercontent.com/17825804/214781807-be4ec293-cc08-4636-86fe-05119cbfdb1b.png)
 
 * Lesson 8
-  - [What are objects?](https://www.w3schools.com/js/js_objects.asp)
-    - [Lessons series](https://www.w3schools.com/js/js_object_definition.asp) 
-![image](https://user-images.githubusercontent.com/17825804/214781544-5b19b56b-9885-4f70-9f8d-b3d60602dab2.png)
-  - [What are Classes?](https://www.w3schools.com/js/js_classes.asp)
-    - [More details](https://www.w3schools.com/js/js_class_intro.asp) 
+  - What is a [`class`](https://www.w3schools.com/js/js_classes.asp)?
+    - a template for creating an object
+    - class members: {properties, constructor, functions}
+    - [More details](https://www.w3schools.com/js/js_class_intro.asp)
+  - What is an [`object`](https://www.w3schools.com/js/js_objects.asp)?
+    - called an instance from a certain class
+    - [Lessons series](https://www.w3schools.com/js/js_object_definition.asp)     
 
 * Lesson 9
   - [Object oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) AKA Modeling real world problems into mental models which will be translated later into JavaScript code
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_abstraction), 
       - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
+        - Overloading and overriding functions
         - [More details](https://www.w3schools.com/js/js_class_inheritance.asp)
-      - [Polymorphism](https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism), 
       - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
 
