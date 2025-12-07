@@ -18,6 +18,7 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * [Foundation of JavaScript Programming Language](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Learning-Plan)
+  - [Naming convention in programming](https://en.wikipedia.org/wiki/Naming_convention_(programming))
   - [Lab exercises](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Lab-exercises-of-Javascript)
 
 ***
