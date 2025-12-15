@@ -85,6 +85,7 @@ Happy learning 😉
         - [More details](https://www.w3schools.com/js/js_class_inheritance.asp)
       - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
+  - Class name (noun) vs. function name (verb)
 
 * Lesson 10
   - [Working with JSON](https://www.w3schools.com/js/js_json.asp)
