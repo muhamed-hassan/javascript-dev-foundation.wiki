@@ -71,10 +71,8 @@ Happy learning 😉
   - What is a [`class`](https://www.w3schools.com/js/js_classes.asp)?
     - a template for creating an object
     - class members: {properties, constructor, functions}
-    - [More details](https://www.w3schools.com/js/js_class_intro.asp)
   - What is an [`object`](https://www.w3schools.com/js/js_objects.asp)?
     - called an instance from a certain class
-    - [Lessons series](https://www.w3schools.com/js/js_object_definition.asp)     
 
 * Lesson 9
   - [Object oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) AKA Modeling real world problems into mental models which will be translated later into JavaScript code
