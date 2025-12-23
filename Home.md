@@ -30,8 +30,8 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 # References:
 
 * JavaScript programming language
-  - [JavaScript Programming Language - Wikibook](https://en.wikibooks.org/wiki/JavaScript)
   - [Beginning JavaScript](https://drive.google.com/file/d/1RLP7cOwAqX5B6NAC2cUXiYQ7MLtf2b4A/view?usp=sharing)
+  - [JavaScript Programming Language - Wikibook](https://en.wikibooks.org/wiki/JavaScript)
 
 ***
 
