@@ -21,14 +21,13 @@ Happy learning 😉
 
 * Lesson 1
   - [Overview](https://en.wikipedia.org/wiki/JavaScript)
-  - [Hello world to JavaScript](https://www.w3schools.com/js/js_intro.asp)
 
 * Lesson 2
-  - [Data types](https://www.w3schools.com/js/js_datatypes.asp)
-  - [Variables](https://www.w3schools.com/js/js_variables.asp)
+  - Data types
+  - Variables
 
 * Lesson 3
-  - [Operators](https://www.w3schools.com/js/js_operators.asp)
+  - Operators
     - Assignment: `=`
     - Arithmetic: `+, -, *, /, %`
     - Comparison: `==, !=, >, >=, <, <=` 
@@ -39,37 +38,38 @@ Happy learning 😉
 * Lesson 4
   - Flow of Control
     - Conditionals
-      - [if](https://www.w3schools.com/js/js_if_else.asp)
-      - [Switch](https://www.w3schools.com/js/js_switch.asp)
+      - if
+      - Switch
     - Loops (while, for)
-      - [while](https://www.w3schools.com/js/js_loop_while.asp)
-      - [for](https://www.w3schools.com/js/js_loop_for.asp)
-      - [break and continue](https://www.w3schools.com/js/js_break.asp)
+      - while
+      - for
+      - break and continue
 
 * Lesson 5
-  - [Scope](https://www.w3schools.com/js/js_scope.asp)
+  - Scope
 
 * Lesson 6
   - Data structures
-    - [Arrays](https://www.w3schools.com/js/js_arrays.asp)
+    - Arrays
       - 1 dimensional array
       - how to declare it
       - how to initialize it
       - how to loop through it
-      - [Built-in functions](https://www.w3schools.com/js/js_array_methods.asp)
-    - [Sets](https://www.w3schools.com/js/js_sets.asp)
-    - [Maps](https://www.w3schools.com/js/js_maps.asp)
+      - Built-in functions
+    - Sets
+    - Maps
 
 * Lesson 7
-  - [Functions](https://en.wikibooks.org/wiki/JavaScript/Functions)
-    - [Lessons series](https://www.w3schools.com/js/js_function_definition.asp) 
-![image](https://user-images.githubusercontent.com/17825804/214781807-be4ec293-cc08-4636-86fe-05119cbfdb1b.png)
+  - Functions
+    - Types: void and non-void
+    - Parameters and arguments
+    - What is the `return` keyword?
 
 * Lesson 8
-  - What is a [`class`](https://www.w3schools.com/js/js_classes.asp)?
+  - What is a `class`?
     - a template for creating an object
     - class members: {properties, constructor, functions}
-  - What is an [`object`](https://www.w3schools.com/js/js_objects.asp)?
+  - What is an `object`?
     - called an instance from a certain class
 
 * Lesson 9
@@ -78,43 +78,29 @@ Happy learning 😉
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_abstraction), 
       - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
         - Overloading and overriding functions
-        - [More details](https://www.w3schools.com/js/js_class_inheritance.asp)
       - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
   - Class name (noun) vs. function name (verb)
 
 * Lesson 10
-  - [Working with JSON](https://www.w3schools.com/js/js_json.asp)
-    - [Lessons series](https://www.w3schools.com/js/js_json_intro.asp) 
-![image](https://user-images.githubusercontent.com/17825804/214784300-61870f37-1eaf-4763-b783-f8a91b12117a.png)
+  - Working with [JSON](https://en.wikipedia.org/wiki/JSON)
 
 * Lesson 11
   - [Browser Object Model = BOM](https://en.wikipedia.org/wiki/Browser_Object_Model)
-    - [Lessons series](https://www.w3schools.com/js/js_window.asp) 
-![image](https://user-images.githubusercontent.com/17825804/214785814-4291ba28-7b06-4d86-9e3b-a55363f55180.png)
 
 * Lesson 12
   - [Document Object Model = DOM](https://en.wikipedia.org/wiki/Document_Object_Model)
-    - [Introduction](https://en.wikibooks.org/wiki/JavaScript/Introduction_to_the_Document_Object_Model_(DOM))
-    - [Finding elements](https://en.wikibooks.org/wiki/JavaScript/Finding_elements)
-    - [Changing elements](https://en.wikibooks.org/wiki/JavaScript/Changing_elements)
-    - [Adding elements](https://en.wikibooks.org/wiki/JavaScript/Adding_elements)
-    - [Removing elements](https://en.wikibooks.org/wiki/JavaScript/Removing_elements)
-    - [Restructure the DOM tree](https://en.wikibooks.org/wiki/JavaScript/Restructure_DOM)
-    - [Changing element styles](https://en.wikibooks.org/wiki/JavaScript/Changing_element_styles)
-    - [Event handling](https://en.wikibooks.org/wiki/JavaScript/Event_handling)
-    - [Lessons series](https://www.w3schools.com/js/js_htmldom.asp) 
-![image](https://user-images.githubusercontent.com/17825804/214786358-876cc955-ac02-45ff-9531-b45f35b281c5.png)
+    - Finding elements
+    - Changing elements
+    - Adding elements
+    - Removing elements
+    - Restructure the DOM tree
+    - Changing element styles
+    - Event handling
 
 * Lesson 13
-    - Best practices
-      - [JavaScript style guide](https://www.w3schools.com/js/js_conventions.asp) 
-      - [JavaScript common mistakes](https://www.w3schools.com/js/js_mistakes.asp)
-      - [JavaScript performance](https://www.w3schools.com/js/js_performance.asp)
-      - [JavaScript errors](https://www.w3schools.com/js/js_errors.asp)
-      - [JavaScript debugging](https://www.w3schools.com/js/js_debugging.asp)
-      - [Comments](https://www.w3schools.com/js/js_comments.asp)
-      - Reserved keywords
+    - Comments
+    - Reserved keywords
 
 * Lesson 14
   - Memory management
