@@ -31,7 +31,8 @@ The main objective of this repository is to qualify yourself by getting `hands-o
 
 * JavaScript programming language
   - [Beginning JavaScript](https://drive.google.com/file/d/1RLP7cOwAqX5B6NAC2cUXiYQ7MLtf2b4A/view?usp=sharing)
-  - [JavaScript Programming Language - Wikibook](https://en.wikibooks.org/wiki/JavaScript)
+  - [w3schools](https://www.w3schools.com/js/default.asp)
+  - [Wikibook](https://en.wikibooks.org/wiki/JavaScript)
 
 ***
 
