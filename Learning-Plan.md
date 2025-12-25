@@ -83,12 +83,15 @@ Happy learning 😉
   - Class name (noun) vs. function name (verb)
 
 * Lesson 10
-  - Working with [JSON](https://en.wikipedia.org/wiki/JSON)
+  - Exceptions handling
 
 * Lesson 11
-  - [Browser Object Model = BOM](https://en.wikipedia.org/wiki/Browser_Object_Model)
+  - Working with [JSON](https://en.wikipedia.org/wiki/JSON)
 
 * Lesson 12
+  - [Browser Object Model = BOM](https://en.wikipedia.org/wiki/Browser_Object_Model)
+
+* Lesson 13
   - [Document Object Model = DOM](https://en.wikipedia.org/wiki/Document_Object_Model)
     - Finding elements
     - Changing elements
@@ -98,20 +101,20 @@ Happy learning 😉
     - Changing element styles
     - Event handling
 
-* Lesson 13
+* Lesson 14
     - Comments
     - Reserved keywords
 
-* Lesson 14
+* Lesson 15
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Heap)?
 
-* Lesson 15
+* Lesson 16
   - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
-* Lesson 16
+* Lesson 17
   - [JavaScript runner AKA engine](https://en.wikipedia.org/wiki/JavaScript_engine)
     - Inside [Nodejs](https://en.wikipedia.org/wiki/Node.js) server that used to run the deployed JavaScript applications which utilizes [React](https://en.wikipedia.org/wiki/React_(software)) as a development framework
 
