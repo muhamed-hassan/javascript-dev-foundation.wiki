@@ -1,12 +1,6 @@
 ![Javascript_badge svg](https://github.com/user-attachments/assets/bf98710c-71bb-40d0-8326-9bc0cdd9e65e)
 
 ***
-
-# Warning ⚠️:
-
-The main objective of this repository is to qualify yourself by getting `hands-on-experience` as much as you can before joining a [standalone corporate](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend) in the **future** as a **Junior JavaScript Developer [Web Frontend]**.
-
-***
 ***
 
 # Prerequisites:
