@@ -112,9 +112,6 @@ Happy learning 😉
     - What is the [heap](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Heap)?
 
 * Lesson 16
-  - [List of unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
-
-* Lesson 17
   - [JavaScript runner AKA engine](https://en.wikipedia.org/wiki/JavaScript_engine)
     - Inside [Nodejs](https://en.wikipedia.org/wiki/Node.js) server that used to run the deployed JavaScript applications which utilizes [React](https://en.wikipedia.org/wiki/React_(software)) as a development framework
 
