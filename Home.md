@@ -35,7 +35,9 @@
 ***
 ***
 
-After mastering the basics of JavaScript programming language, you can start with this [web-frontend program](https://github.com/muhamed-hassan/js-web-frontend-program).
+# Where to go next:
+
+You can start learning [web-frontend program](https://github.com/muhamed-hassan/js-web-frontend-program).
 
 ***
 ***
