@@ -49,7 +49,7 @@ Happy learning 😉
   - Scope
 
 * Lesson 6
-  - Data structures
+  - Implemented data structures in JavaScript
     - Arrays
       - 1 dimensional array
       - how to declare it
