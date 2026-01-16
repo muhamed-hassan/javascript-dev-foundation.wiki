@@ -26,6 +26,4 @@ Nice VS-Code extension to try which is called [live-server](https://marketplace.
 ***
 ***
 
-[`web-frontend-poc-in-js`](https://github.com/muhamed-hassan/web-frontend-poc-in-js) is made to demonstrate a primitive example that justifies using **React** as a high level abstraction instead of simple functionalities from plain JavaScript.
-
 **`In action:`** You are concerned with [**one tier ONLY**](https://github.com/muhamed-hassan/safe_planet/wiki/Architectural-Components) of the architecture as mentioned before. Just check the web-frontend segment.
