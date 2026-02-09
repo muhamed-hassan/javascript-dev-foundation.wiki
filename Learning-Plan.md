@@ -73,13 +73,12 @@ Happy learning 😉
     - called an instance from a certain class
 
 * Lesson 9
-  - [Object oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming) AKA Modeling real world problems into mental models which will be translated later into JavaScript code
+  - Object oriented programming AKA Modeling real world problems into mental models which will be translated later into JavaScript code
     - Concepts:
-      - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_abstraction), 
-      - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
+      - Inheritance
         - Code reuse        
         - Overriding parent class functions
-      - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
+      - Encapsulation
         - Class members: properties and functions
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
   - Class name (noun) vs. function name (verb)
