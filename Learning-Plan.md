@@ -77,8 +77,10 @@ Happy learning 😉
     - Concepts:
       - [Abstraction](https://en.wikipedia.org/wiki/Object-oriented_programming#Data_abstraction), 
       - [Inheritance](https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation), 
-        - Overloading and overriding functions
+        - Code reuse        
+        - Overriding parent class functions
       - [Encapsulation](https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation)
+        - Class members: properties and functions
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
   - Class name (noun) vs. function name (verb)
 
