@@ -68,28 +68,24 @@ Happy learning 😉
 * Lesson 8
   - What is a `class`?
     - a template for creating an object
-    - class members: {properties, constructor, functions}
+    - class members: {properties, functions}
   - What is an `object`?
     - called an instance from a certain class
-
-* Lesson 9
-  - Object oriented programming AKA Modeling real world problems into mental models which will be translated later into JavaScript code
-    - Concepts:
-      - Inheritance
-        - Code reuse        
-        - Overriding parent class functions
-      - Encapsulation
-        - Class members: properties and functions
+  - Code reuse through inheritance
+    - parent class functions can be overridden 
+      - `super` keyword
+  - Encapsulation (How to form a class?)
+    - Class members: properties and functions
   - [Class diagram](https://en.wikipedia.org/wiki/Class_diagram)
   - Class name (noun) vs. function name (verb)
 
-* Lesson 10
+* Lesson 9
   - Working with [JSON](https://en.wikipedia.org/wiki/JSON)
 
-* Lesson 11
+* Lesson 10
   - [Browser Object Model = BOM](https://en.wikipedia.org/wiki/Browser_Object_Model)
 
-* Lesson 12
+* Lesson 11
   - [Document Object Model = DOM](https://en.wikipedia.org/wiki/Document_Object_Model)
     - Finding elements
     - Changing elements
@@ -99,17 +95,17 @@ Happy learning 😉
     - Changing element styles
     - Event handling
 
-* Lesson 13
+* Lesson 12
     - Comments
     - Reserved keywords
 
-* Lesson 14
+* Lesson 13
   - Memory management
     - What is the [GC](https://github.com/muhamed-hassan/safe_planet/wiki/Garbage-collection-in-high-level-programming-languages)?
     - What is the [stack](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Stack)?
     - What is the [heap](https://github.com/muhamed-hassan/javascript-dev-foundation/wiki/Heap)?
 
-* Lesson 15
+* Lesson 14
   - [JavaScript runner AKA engine](https://en.wikipedia.org/wiki/JavaScript_engine)
     - Inside [Nodejs](https://en.wikipedia.org/wiki/Node.js) server that used to run the deployed JavaScript applications which utilizes [React](https://en.wikipedia.org/wiki/React_(software)) as a development framework
 
